@@ -1,0 +1,836 @@
+@charset "UTF-8";
+
+/* 全体適用～～～ */
+html {
+    font-size: 62.5%;
+    line-height: 1.0;
+    scroll-behavior: smooth;
+}
+body {
+    font-size: 1.6rem;
+    font-family: "Noto Sans JP", sans-serif;
+    letter-spacing: 0.1em;
+}
+h2 {
+    font-size: 4.2rem;
+    font-weight: bold;
+    letter-spacing: 0.1em;
+    text-align: center;
+    text-transform: uppercase;
+}
+h2 span {
+    display: block;
+    position: relative;
+    padding-top: 1.6rem;
+    margin-bottom: 4.8rem;
+    font-size: 1.6rem;
+    font-weight: normal;
+    letter-spacing: 0.1em;
+}
+h2 span::before {
+    display: inline-block;
+    transform: translateY(-0.5rem);
+    padding-right: .8rem;
+    content: url(../images/line.svg);
+}
+h2 span::after {
+    display: inline-block;
+    transform: translateY(-0.5rem);
+    padding-left: .8rem;
+    content: url(../images/line.svg);
+}
+h2,
+h3,
+.gMenu ul,
+.qaIcon span,
+.submitButton,
+footer {
+    font-family: "Noto Serif JP", "Noto Sans JP", sans-serif;
+}
+/* ～～～全体適用 */
+/* header～～～ */
+header {
+    display: flex;
+    align-items: center;
+}
+.headerInnerWrap {
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: fit-content;
+    min-height: 5.2rem;
+    max-height: 8.2rem;
+    padding: 1.8vw;
+    background-color: #ffffff;
+    z-index: 99;
+}
+.logo {
+    width: 31%;
+    max-width: 40rem;
+    margin-right: auto;
+}
+.logo img {
+    width: 100%;
+}
+.gMenu .menuBtn {
+    display: none;
+}
+.gMenu ul {
+    display: flex;
+    gap: 3vw;
+    font-size: clamp(10px, 1.6rem, 16px);
+    font-weight: 500;
+    line-height: 1.6rem;
+    text-wrap: nowrap;
+}
+.menu li a:hover {
+    color: #ff3c00;
+    border-bottom: .2rem solid #ff3c00;
+}
+/* ～～～header */
+/* main～～～ */
+.mainVisual img {
+    width: 100%;
+    height: 54.5rem;
+    margin-bottom: 16rem;
+    object-fit: cover;
+}
+.contentWrap {
+    width: 102rem;
+    max-width: 1020px;
+    margin: 0 auto 16rem;
+}
+    /* コンセプトセクション～～～ */
+.conceptSec p:not(:last-child) {
+    margin-bottom: 2.4rem;
+}
+.conceptSec p span {
+    display: block;
+    font-size: 2.8rem;
+    letter-spacing: 0.1em;
+    text-align: center;
+}
+.conceptSec p:last-child {
+    margin: 0 auto;
+    line-height: 2.0;
+}
+    /* ～～～コンセプトセクション */
+    /* サービスセクション～～～ */
+.serviceSec ul {
+    display: flex;
+    justify-content: space-between;
+}
+.serviceSec ul li {
+    width: 30rem;
+    text-align: center;
+}
+.serviceSec ul li img {
+    max-width: 100%;
+}
+.serviceSec ul li *:not(:last-child) {
+    margin-bottom: 1.6rem;
+}
+.serviceSec h3 {
+    text-align: center;
+    font-size: 2.4rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+}
+.serviceSec ul li p {
+    line-height: 1.5;
+    text-align: start;
+}
+.serviceSec .more {
+    height: 2rem;
+    text-align: end;
+    padding-bottom: .2rem;
+}
+.serviceSec .more a::after {
+    margin-left: .636rem;
+    content: url(../images/arrowMore.svg);
+}
+    /* ～～～サービスセクション */
+    /* フローセクション～～～ */
+.flowSec {
+    width: 100%;
+    padding: 4.8rem 0;
+    margin-bottom: 16rem;
+    background-color: rgba(34, 62, 105, 0.05);
+}
+.flowSec h2 span {
+    color: #B71B26;
+}
+.flowSec h2 span::before,
+.flowSec h2 span::after  {
+    content: url(../images/lineRed.svg);
+}
+.flowSec ol {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    writing-mode: vertical-lr;
+    width: 92rem;
+    max-width: 920px;
+    height: 28rem;
+    margin: 0 auto;
+}
+.flowSec ol li:not(:last-child) {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    width: calc(100% / 11 * 2);
+}
+.flowSec ol li:last-child {
+    width: calc(100% / 11);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.flowProcess {
+    display: block;
+    width: 6rem;
+    border-radius: 6rem;
+    background-color: #333333;
+    color: #ffffff;
+    font-size: 2.8rem;
+    letter-spacing: 0.1em;
+    line-height: 6rem;
+    text-align: center;
+}
+.arrow {
+    display: flex;
+    justify-content: center;
+    align-self: center;
+    width: 6rem;
+    height: 6rem;
+    background: url(../images/arrowFlow.svg) no-repeat center center/cover;
+    background-size: 3rem 6rem;
+}
+.arrow1 {
+    opacity: 0.6;
+}
+.arrow2 {
+    opacity: 0.7;
+}
+.arrow3 {
+    opacity: 0.8;
+}
+.arrow4 {
+    opacity: 0.9;
+}
+    /* ～～～フローセクション */
+    /* Q&Aセクション～～～ */
+.qaWrap dt {
+    margin-bottom: 1.6rem;
+    font-weight: normal;
+}
+.qaWrap dd {
+    margin-bottom: 4.8rem;
+}
+.qaWrap dt,
+.qaWrap dd {
+    display: flex;
+    font-size: 2.0rem;
+    letter-spacing: 0.1em;
+    align-items: baseline;
+}
+.qaWrap .qaText {
+    line-height: 1.5;
+}
+.qaIcon {
+    display: inline-block;
+    width: 5.2rem;
+    height: 5.2rem;
+    border-radius: 50%;
+    margin-right: 0.8rem;
+}
+.qaIcon span {
+    display: inline-block;
+    width: 4.3rem;
+    height: 2.9rem;
+    margin: 0.4rem 0 1.9rem 0.9rem;
+    color: #ffffff;
+    font-size: 3.4rem;
+    font-weight: bold;
+    line-height: 3.4rem;
+    letter-spacing: 0;
+}
+.qaWrap dt > .qaIcon {
+    background-color: #333333;
+}
+.qaWrap dd > .qaIcon {
+    background-color: #B71B26;
+}
+    /* ～～～Q&Aセクション */
+    /* コンタクトセクション～～～ */
+.contactSec {
+    width: 100%;
+    padding: 4.8rem 0;
+    margin-bottom: 15.9rem;
+    background-color: rgba(34, 62, 105, 0.15);
+}
+.contactSec .formInnerWrap {
+    width: 102rem;
+    max-width: 1020px;
+    padding: 4.8rem 0;
+    margin: 0 auto;
+    background-color: rgba(255, 255, 255, 0.5);
+}
+.formInnerWrap > div {
+    display: flex;
+    height: 5.2rem;
+    margin-bottom: 2.4rem;
+    font-size: 2rem;
+    line-height: 5.2rem;
+}
+.formInnerWrap .selectType {
+    height: 2.4rem;
+    margin-bottom: 2.4rem;
+    line-height: 1.0;
+}
+.itemWrap {
+    flex-basis: 33.2rem;
+    text-align: end;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+        /* 「必須」の装飾部分 */
+.itemWrap span {
+    display: inline-block;
+    width: 5.8rem;
+    height: 2.4rem;
+    border-radius: .8rem;
+    margin: 0 1.2rem 0 .8rem;
+    background-color: #B71B26;
+    color: #ffffff;
+    font-size: 1.6rem;
+    line-height: 2.4rem;
+    text-align: center;
+    vertical-align: middle;
+}
+        /* フォーム右側部分～～～ */
+input[type="radio"] {
+    width: 2.4rem;
+    height: 2.4rem;
+    margin-right: .4rem;
+    /* vertical-align: baseline; */
+}
+.formInnerWrap .selectType div:last-child {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+    line-height: 1;
+}
+.selectType label {
+    display: flex;
+    align-items: center;
+    line-height: 1;
+    height: 2.4rem;
+}
+.selectType label:first-child {
+    margin-right: 4rem;
+}
+input[type="text"],
+input[type="email"],
+textarea {
+    background-color: #ffffff;
+}
+input[type="text"] {
+    width: 33.2rem;
+    height: 5.2rem;
+}
+.formInnerWrap .inputAddress {
+    width: 100%;
+    height: 12.8rem;
+}
+.formInnerWrap .inputAddress div {
+    height: 5.2rem;
+    line-height: 5.2rem;
+}
+.formInnerWrap .inputAddress div:last-child {
+    flex-grow: 1;
+    margin-right: 2.4rem;
+}
+.inputAddress .postMark {
+    display: inline-block;
+    margin-bottom: 2.4rem;
+    vertical-align: middle;
+}
+.inputAddress input[type="text"]:nth-child(2) {
+    width: 22.2rem;
+    margin-bottom: 2.4rem;
+}
+.inputAddress input[type="text"]:last-child {
+    width: 100%;
+}
+.inputAddress input[type="text"]:last-child,
+input[type="email"],
+textarea {
+    flex-grow: 1;
+    margin-right: 2.4rem;
+}
+textarea {
+    height: 20.8rem;
+}
+.message {
+    padding-right: 7.8rem;
+}
+.formInnerWrap .inputMessage {
+    height: 20.8rem;
+    margin-bottom: 4.8rem;
+}
+.formInnerWrap label:hover {
+    border-radius: 2rem;
+    box-shadow: 0 0 1rem 2rem #8db1ff inset;
+}
+        /* ～～～フォーム右側部分 */
+        /* 送信ボタン */
+.formInnerWrap .submitButton {
+    position: relative;
+    justify-self: center;
+    width: 30rem;
+    height: 6.8rem;
+    margin: 0;
+    background-color: #333333;
+    color: #ffffff;
+    line-height: 6.8rem;
+    text-align: center;
+    font-weight: bold;
+}
+.formInnerWrap .submitButton input[type="submit"] {
+    width: 100%;
+    height: 100%;
+    font-size: 2.0rem;
+}
+.formInnerWrap .submitButton::after {/* 三角 */
+    position: absolute;
+    top: 50%;
+    left: 25rem;
+    transform: translateY(-50%);
+    content: "";
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-top: 0.9rem solid transparent;
+    border-bottom: 0.9rem solid transparent;
+    border-left: 0.95rem solid #ffffff;
+    border-right: 0;
+}
+.formInnerWrap .submitButton:hover {
+    background-color: #001aaa;
+    transition: background-color 1s ease 0s;
+}
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus {
+    box-shadow: 0 0 .2rem .4rem #8db1ff;
+}
+    /* ～～～コンタクトセクション */
+    /* トップへ */
+.pageTopLink {
+    height: 6rem;
+}
+.pageTopLink div {
+    width: 6rem;
+    height: 6rem;
+    margin: 0 2.4rem 0 auto ;
+    background: #333333 url(../images/arrowTop.svg) no-repeat center center/contain;
+    background-size: 4rem 2rem;
+}
+.pageTopLink div a {
+    display: inline-block;
+    width: 6rem;
+    height: 6rem;
+}
+/* ～～～main */
+/* footer */
+.footer {
+    height: 6.2rem;
+    background-color: #333333;
+    color: #ffffff;
+    text-align: center;
+}
+.footer p small {
+    line-height: 6.2rem;
+    font-size: 1.4rem;
+}
+/*  ～～～footer */
+/* レスポンシブ1～～～ */
+@media screen and (max-width:1040px) {
+    h2 {
+        font-size: 2.8rem;
+    }
+    h2 span {
+        padding-top: .8rem;
+        margin-bottom: 2.4rem;
+        font-size: 1.2rem;
+    }
+    h2 span::before {
+        transform: translateY(-0.3rem);
+    }
+    h2 span::after {
+        transform: translateY(-0.3rem);
+    }
+    .contentWrap {
+        width: 100%;
+        padding: 0 1.2rem;
+        margin: 0 0 8rem;
+    }
+    .gMenu ul {
+        gap:1.8vw;
+        font-size: clamp(10px, 1.4rem, 14px);
+        letter-spacing: 0.1em;
+    }
+    /* コンセプトセクション～～～ */
+    .conceptSec p:not(:last-child) {
+        margin-bottom: 1.6rem;
+    }
+    .conceptSec p span {
+        font-size: 2.0rem;
+        letter-spacing: 0.1em;
+    }
+    .conceptSec p:last-child {
+        font-size: 1.4rem;
+        letter-spacing: 0.1em;
+    }
+    /* ～～～コンセプトセクション */
+    /* サービスセクション～～～ */
+    .serviceSec ul {
+        flex-direction: column;
+        align-items: center;
+    }
+    .serviceSec ul li {
+        width: fit-content;
+        max-width: 600px;
+    }
+    .serviceSec ul li:not(:last-child) {
+        margin-bottom: 4.8rem;
+    }
+    .serviceSec ul li *:not(:last-child) {
+        margin-bottom: .8rem;
+    }
+    .serviceSec h3 {
+        font-size: 2.0rem;
+        letter-spacing: 0.1em;
+    }
+    .serviceSec ul li p {
+        font-size: 1.4rem;
+        letter-spacing: 0.1em;
+    }
+    .serviceSec .more {
+        height: 1.4rem;
+        padding-bottom: 0;
+        font-size: 1.4rem;
+        letter-spacing: 0.1em;
+    }
+    /* ～～～サービスセクション */
+    /* フローセクション～～～ */
+    .flowSec {
+        padding: 1.6rem 0;
+        margin-bottom: 8rem;
+    }
+    .flowSec ol {
+        writing-mode: horizontal-tb;
+        width: 30rem;
+        max-width: 100%;
+        height: 35.2rem;
+        align-items: center;
+    }
+    .flowSec ol li:not(:last-child) {
+        width: 100%;
+        height: 6.4rem;
+        align-items: center;
+    }
+    .flowSec ol li:last-child {
+        width: 100%;
+        height: 3.2rem;
+        align-items: center;
+    }
+    .flowProcess {
+        width: 30rem;
+        max-width: 300px;
+        font-size: 1.6rem;
+        line-height: 2.0;
+    }
+    .arrow {
+        top: 100%;
+        left: 45%;
+        height: 3.2rem;
+        transform: rotate(90deg);
+        background-size: 1.6rem 3.2rem;
+    }
+    /* ～～～フローセクション */
+    /* Q&Aセクション～～～ */
+    .qaWrap dd {
+        margin-bottom: 2.4rem;
+    }
+    .qaWrap dt,
+    .qaWrap dd {
+        font-size: 1.6rem;
+    }
+    .qaWrap .qaText {
+        padding-top: 0.5rem;
+    }
+    .qaWrap dd .qaText {
+        padding-top: 0.6rem;
+    }
+    .qaIcon {
+        width: 3.6rem;
+        height: 3.6rem;
+        border-radius: 50%;
+        margin-right: 0.7rem;
+    }
+    .qaIcon span {
+        width: 2.6rem;
+        height: 2rem;
+        margin: 0.5rem 0 1.1rem 0.9rem;
+        font-size: 2.0rem;
+        line-height: 2rem;
+    }
+    /* ～～～Q&Aセクション */
+    /* コンタクトセクション～～～ */
+    .contactSec {
+        padding: 1.6rem 0;
+        margin-bottom: 8rem;
+    }
+    .contactSec .formInnerWrap {
+        width: 64rem;
+        max-width: 100%;
+        padding: 0 1.2rem;
+        background-color: inherit;
+    }
+    .formInnerWrap > div {
+        display: block;
+        height: 5.6rem;
+        font-size: 1.6rem;
+        line-height: 3rem;
+    }
+    .formInnerWrap .selectType {
+        height: 5rem;
+    }
+    .formInnerWrap .selectType div:last-child {
+        display: flex;
+        justify-content: center;
+        height: 1.6rem;
+        line-height: 1.0;
+    }
+    .formInnerWrap .selectType div label {
+        font-size: 1.4rem;
+    }
+    .itemWrap {
+        height: 1.8rem;
+        text-align: center;
+        margin-bottom: .8rem;
+        font-size: clamp(10px, 1.6rem, 20px);
+        line-height: 1.0;
+        justify-content: center;
+    }
+    .selectType .itemWrap {
+        margin-bottom: 1.8rem;
+    }
+    .itemWrap span {
+        width: 4rem;
+        height: 1.8rem;
+        margin: 0 0 0 .4rem;
+        font-size: 1.0rem;
+        line-height: 1.8rem;
+    }
+/* フォーム右側にあったもの */
+    input[type="radio"] {
+        width: 1.6rem;
+        height: 1.6rem;
+    }
+    .selectType label {
+        font-size: 1.6rem;
+    }
+    input[type="text"],
+    .inputAddress input[type="text"]:last-child,
+    input[type="email"],
+    textarea {
+        width: 100%;
+        height: 3rem;
+        margin-right: 0;
+        vertical-align: top;
+    }
+    .formInnerWrap .inputAddress {
+        height: 9.4rem;
+    }
+    .formInnerWrap .inputAddress .itemWrap {
+        height: 1.8rem;
+        margin-bottom: .8rem;
+    }
+    .formInnerWrap .inputAddress div {
+        height: 3rem;
+        line-height: 1.0;
+    }
+    .formInnerWrap .inputAddress div:last-child {
+        margin-right: 0;
+    }
+    .inputAddress .postMark {
+        margin-bottom: .8rem;
+        line-height: 3rem;
+    }
+    .inputAddress input[type="text"]:nth-child(2) {
+        width: 12.5rem;
+        margin-bottom: .8rem;
+    }
+    textarea {
+        height: 12rem;
+    }
+    .message {
+        padding-right: 0;
+    }
+    .formInnerWrap .inputMessage {
+        height: 14.4rem;
+        margin-bottom: 2.4rem;
+    }
+        /* ～～～フォーム右側部分 */
+        /* 送信ボタン */
+    .formInnerWrap .submitButton {
+        width: 20rem;
+        height: 4.8rem;
+        line-height: 4.8rem;
+    }
+    .formInnerWrap .submitButton input[type="submit"] {
+        font-size: 1.6rem;
+        vertical-align: baseline;
+    }
+    .formInnerWrap .submitButton::after {/* 三角 */
+        left: 17.5rem;
+        border-top: 0.6rem solid transparent;
+        border-bottom: 0.6rem solid transparent;
+        border-left: 0.6rem solid #ffffff;
+    }
+    /* ～～～コンタクトセクション */
+    /* トップへ */
+    .pageTopLink {
+        height: 4.6rem;
+    }
+    .pageTopLink div {
+        width: 4.6rem;
+        height: 4.7rem;
+        margin: 0 1.2rem 0 auto ;
+        background-size: 3rem 1.5rem;
+    }
+    .pageTopLink div a {
+        width: 4.6rem;
+        height: 4.6rem;
+    }
+    /* ～～～main */
+    /* footer */
+    .footer {
+        height: 4.5rem;
+    }
+    .footer p small {
+        line-height: 4.5rem;
+        font-size: 1.2rem;
+    }
+}   
+/* ～～～レスポンシブ1 */
+/* レスポンシブ2～～～ */
+@media screen and (max-width:768px) {
+        /* ハンバーガーメニュー～～～ */
+    .gMenu ul {
+        display: block;
+        font-size: 1.6rem;
+        letter-spacing: 0.1em;
+    }
+    .menu {
+        height: 53.2rem;
+    }
+    .headerInnerWrap {
+        width: 100%;
+        padding: 1.6rem 1.2rem;
+    }
+    .logo {
+        width: 24rem;
+    }
+    .logo img {
+        max-width: 80%;
+        min-width: 240px;
+    }
+    .mainVisual {
+        overflow: hidden;
+    }
+    .mainVisual img {
+        height: 48rem;
+        transform: scale(1.1);
+        transform-origin: center bottom;
+        margin-bottom: 4.8rem;
+    }
+    .contactSec .formInnerWrap {
+        width: 100%;
+        background-color: inherit;
+    }
+    .gMenu {
+        position: fixed;
+        right: 0;
+        top: 0;
+        width: 100%;
+        height: 5.2rem;
+        z-index: 99;
+    }
+    .gMenu .menuIcon {
+        cursor: pointer;
+        position: absolute;
+        right: 1.2rem;
+        top: 2.1rem;
+        padding-top: .5rem;
+        height: 1.2rem;
+    }
+    .gMenu .menuIcon .navIcon {
+        background: #B71B26;
+        display: block;
+        height: .2rem;
+        width: 3.1rem;
+        position: relative;
+        transition: background .4s ease-out; 
+    }
+    .gMenu .menuIcon .navIcon::before,
+    .gMenu .menuIcon .navIcon::after {
+        background: #B71B26;
+        content: '';
+        display: block;
+        height: 100%;
+        position: absolute;
+        transition: all .4s ease-out;
+        width: 100%;
+    }
+    .gMenu .menuIcon .navIcon::before {top: 1rem;}
+    .gMenu .menuIcon .navIcon::after {top: -1rem;}
+    /* 表示メニュー */
+    .gMenu .menu {
+        background-color: rgba(255,255,255,0.9);
+        overflow: hidden;
+        max-height: 0;
+        transition: max-height .6s;
+        text-align: center;
+    }
+    .gMenu .menu li:first-of-type {
+        padding-top: 5rem;
+    }
+    .gMenu .menu li a {
+        display: block;
+        padding: 2.4rem 2rem;
+        text-decoration: none;
+        text-transform: uppercase;
+    }
+    .gMenu .menu li a:hover {
+        background-color: #FFFFFF;
+    }
+    .gMenu .menuBtn:checked ~ .menu {
+        max-height: 53.2rem;
+        transition: max-height .6s;
+    }
+    .gMenu .menuBtn:checked ~ .menuIcon .navIcon {background: transparent;}
+    .gMenu .menuBtn:checked ~ .menuIcon .navIcon::before {transform: rotate(-45deg);top: 0;}
+    .gMenu .menuBtn:checked ~ .menuIcon .navIcon::after {transform: rotate(45deg);top: 0;}
+        /* ～～～ハンバーガーメニュー */
+}
+/* ～～～レスポンシブ2 */
